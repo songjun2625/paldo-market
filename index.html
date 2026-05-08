@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="팔도장터 — 전국 8도 산지에서 직접 가져온 지역특산품. 제주 한라봉, 영광 굴비, 안동소주, 횡성한우, 보성 녹차까지 산지직송 전문 커머스.">
+  <meta name="theme-color" content="#c8472a">
+  <meta property="og:title" content="팔도장터 | 산지직송 지역특산품 커머스">
+  <meta property="og:description" content="전국 8도 산지에서 직접 가져온 지역특산품을 만나보세요.">
+  <meta property="og:type" content="website">
+  <title>팔도장터 | 산지직송 지역특산품</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ctext y='26' font-size='26'%3E%F0%9F%8C%BE%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+  <!-- Top Bar -->
+  <div class="topbar">
+    🚚 5만원 이상 구매 시 <strong>전국 무료배송</strong> · 산지에서 24시간 이내 직접 발송
+  </div>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="/" class="logo">
+        <span class="logo-mark">🌾</span>
+        <span>팔도장터</span>
+        <span class="logo-sub">PALDO MARKET</span>
+      </a>
+      <nav class="nav">
+        <a href="#products" class="active">전체상품</a>
+        <a href="#regions">팔도지도</a>
+        <a href="#features">상회소개</a>
+        <a href="#story">산지이야기</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-btn" title="검색" aria-label="검색">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+        </button>
+        <button class="icon-btn" data-action="open-cart" title="장바구니" aria-label="장바구니">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3h2l2.7 13.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L23 6H6"/><circle cx="9" cy="21" r="1.5"/><circle cx="18" cy="21" r="1.5"/></svg>
+          <span class="cart-count" id="cartCount" style="display:none">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div>
+        <span class="hero-tag">🇰🇷 산지직송 · 농가 직거래</span>
+        <h1>팔도의 진짜 맛,<br><span class="accent">산지에서</span> 바로 보냅니다</h1>
+        <p>전국 8도 산지의 농부·어부·장인이 직접 보내드리는 진짜 지역특산품. 중간 유통 없이 더 신선하게, 더 합리적인 가격으로 만나보세요.</p>
+        <a href="#products" class="hero-cta">
+          전체상품 보기
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+        </a>
+        <div class="hero-stats">
+          <div>
+            <div class="hero-stat-num">8</div>
+            <div class="hero-stat-label">팔도 산지</div>
+          </div>
+          <div>
+            <div class="hero-stat-num">120+</div>
+            <div class="hero-stat-label">파트너 농가</div>
+          </div>
+          <div>
+            <div class="hero-stat-num">24h</div>
+            <div class="hero-stat-label">산지직송</div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-image"></div>
+    </div>
+  </section>
+
+  <!-- Features Strip -->
+  <section class="features" id="features">
+    <div class="container features-grid">
+      <div class="feature">
+        <div class="feature-icon">🌾</div>
+        <div>
+          <div class="feature-title">산지에서 바로</div>
+          <div class="feature-desc">중간 유통 없이 농가에서 직접 발송</div>
+        </div>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">🚚</div>
+        <div>
+          <div class="feature-title">24시간 신선배송</div>
+          <div class="feature-desc">주문 후 24시간 이내 산지 발송 보장</div>
+        </div>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">🏆</div>
+        <div>
+          <div class="feature-title">엄선된 명인의 맛</div>
+          <div class="feature-desc">지역 명인·장인이 만든 정직한 특산품</div>
+        </div>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">💝</div>
+        <div>
+          <div class="feature-title">100% 환불보장</div>
+          <div class="feature-desc">상품 불만족 시 7일 이내 전액 환불</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products -->
+  <section class="section" id="products">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <h2 class="section-title">팔도 산지 베스트</h2>
+          <p class="section-subtitle">지금 가장 사랑받는 지역특산품을 만나보세요</p>
+        </div>
+      </div>
+
+      <div class="regions" id="regions">
+        <button class="region-pill active" data-region="전체">전체</button>
+        <button class="region-pill" data-region="경기">경기</button>
+        <button class="region-pill" data-region="강원">강원</button>
+        <button class="region-pill" data-region="경북">경북</button>
+        <button class="region-pill" data-region="경남">경남</button>
+        <button class="region-pill" data-region="전남">전남</button>
+        <button class="region-pill" data-region="제주">제주</button>
+      </div>
+
+      <div class="grid" id="productGrid"></div>
+    </div>
+  </section>
+
+  <!-- Story -->
+  <section class="section" id="story" style="background: #fff5e1;">
+    <div class="container" style="display:grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center;">
+      <div>
+        <span class="hero-tag">📖 산지 이야기</span>
+        <h2 class="section-title" style="margin: 16px 0 16px;">땅이 주는 정직한 맛,<br>그 시작은 농부의 손에서.</h2>
+        <p style="color: var(--color-ink-soft); font-size: 16px; line-height: 1.8;">
+          팔도장터는 농부·어부·장인의 이야기를 함께 전합니다. 누가, 어디서, 어떻게 길렀는지 — 그 정직한 과정이 진짜 맛의 이유라 믿습니다. 매주 산지 현장을 직접 방문해 검수하고, 가장 좋은 상태로 식탁에 올려드립니다.
+        </p>
+      </div>
+      <div style="aspect-ratio: 4/3; border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow-md); background: url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=900&q=80') center/cover;"></div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-logo">🌾 팔도장터</div>
+          <p class="footer-desc">전국 8도 산지의 진짜 맛을 만나는 곳.<br>농부·어부·장인이 보내드리는 정직한 특산품.</p>
+        </div>
+        <div class="footer-col">
+          <h4>고객지원</h4>
+          <ul>
+            <li><a href="#">공지사항</a></li>
+            <li><a href="#">자주 묻는 질문</a></li>
+            <li><a href="#">배송안내</a></li>
+            <li><a href="#">환불·교환</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>회사</h4>
+          <ul>
+            <li><a href="#">팔도장터 소개</a></li>
+            <li><a href="#">입점 문의</a></li>
+            <li><a href="#">제휴 제안</a></li>
+            <li><a href="#">채용</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>고객센터</h4>
+          <ul>
+            <li>📞 1588-0000</li>
+            <li>평일 09:00–18:00</li>
+            <li>📧 hello@paldo.market</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>© 2026 PALDO MARKET. 산지에서 식탁까지.</div>
+        <div>이용약관 · 개인정보처리방침 · 사업자정보</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Cart Drawer -->
+  <div class="cart-overlay" id="cartOverlay" data-action="close-cart"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="장바구니">
+    <div class="cart-header">
+      <h3>🧺 장바구니</h3>
+      <button class="cart-close" data-action="close-cart" aria-label="닫기">×</button>
+    </div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-footer">
+      <div class="cart-total-row">
+        <span>상품금액</span>
+        <span id="cartSubtotal">0원</span>
+      </div>
+      <div class="cart-total-row">
+        <span>배송비 <span style="font-size:11px; color:#888;">(5만원 이상 무료)</span></span>
+        <span id="cartShipping">무료</span>
+      </div>
+      <div class="cart-total-row grand">
+        <span>총 결제금액</span>
+        <span id="cartGrand">0원</span>
+      </div>
+      <button class="cart-checkout" id="cartCheckout" data-action="checkout" disabled>주문하기</button>
+    </div>
+  </aside>
+
+  <script src="data/products.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
